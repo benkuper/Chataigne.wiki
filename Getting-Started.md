@@ -17,7 +17,7 @@ A State can contain one or multiple Actions, and one or multiple Mappings.
 An Action is a conditionnal, punctual event that will trigger one or more commands when its conditions are met. For exemple "If i press the button A of my wiimote, then i will send a Launch Clip command on Resolume"
 A Mapping is a continuous relationship between a value from a Module and a command that will be affected by this value. This value can be filtered inbetween.
 
-## The StateMachine
+## The Time Machine
 
 The Time Machine is the linear part of Chataigne. It manages sequences with timelines, that you can launch whenever you want to have time-controlled creation.
 A Sequence can have multiple layers of different sorts :
