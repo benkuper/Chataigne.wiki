@@ -22,7 +22,7 @@ var monIntParam = script.addIntParameter("Mon nom","Ma description",5,0,100); //
 
 var monFloatParam = script.addFloatParameter("Mon nom","Ma description",.3,0,1); // ajoute un int avec valeur par defaut à .5, qui peut aller de 0 à 1
 
-var monEnumParam = script.addEnumParam("Mon nom","Ma description"); // ajoute un enum param
+var monEnumParam = script.addEnumParameter("Mon nom","Ma description"); // ajoute un enum param
 // pas encore fonctional car on ne peut pas rajouter d'options
 
 
